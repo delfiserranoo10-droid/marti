@@ -26,7 +26,7 @@ h2{font-family:var(--ui);font-size:clamp(1.3rem,4vw,1.8rem);margin:0 0 1rem;disp
 
 /* Portada */
 .portada{min-height:100svh;display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;padding:2rem 1rem;position:relative;overflow:hidden;
-  background:linear-gradient(rgba(246,241,225,.35),rgba(214,235,208,.55)),url("assets/portada-fondo.jpg") center/cover,var(--salvia)}
+  background:linear-gradient(rgba(246,241,225,.35),rgba(214,235,208,.55)),url("portada-fondo.jpg") center/cover,var(--salvia)}
 .portada-centro{text-align:center;animation:entra 1.2s ease-out both;z-index:1}
 .frase-portada{font-style:italic;margin:0 0 1.2rem}
 .flota{position:absolute;color:var(--medio);opacity:.6;font-size:1.6rem;animation:flota 9s ease-in-out infinite}
